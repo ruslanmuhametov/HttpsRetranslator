@@ -1,0 +1,59 @@
+# Build output
+bin/
+obj/
+publish/
+out/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# Runtime config / local secrets
+appsettings.Development.json
+appsettings.Local.json
+
+# Certificates
+certs/
+*.pfx
+*.cer
+*.crt
+*.key
+*.pem
+
+# Fake responses with real data
+fake-responses.local.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+
+# Test results
+TestResults/
+coverage/
+*.trx
+*.coverage
+*.coveragexml
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
